@@ -1,0 +1,11 @@
+NLTK POS tagger evaluation:
+Accuracy: 0.9184
+Precision: 0.8241
+Recall: 0.8237
+F1 Score: 0.8205
+Start tagging with spaCy:
+spaCy POS tagger evaluation:
+Accuracy: 0.9177
+Precision: 0.8058
+Recall: 0.8164
+F1 Score: 0.8028
